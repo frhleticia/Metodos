@@ -13,24 +13,19 @@ programa
 		
 		escolha (operador){
 			caso '+':
-			totalCalculo=calcSoma(n1,n2)
-			escreva(n1," ",operador," ",n2," = ",totalCalculo)
+			escreva(n1," ",operador," ",n2," = ",calcSoma(n1,n2))
 			pare
 			caso '-':
-			totalCalculo=calcSub(n1,n2)
-			escreva(n1," ",operador," ",n2," = ",totalCalculo)
+			escreva(n1," ",operador," ",n2," = ",calcSub(n1,n2))
 			pare
 			caso '*':
-			totalCalculo=calcMult(n1,n2)
-			escreva(n1," ",operador," ",n2," = ",totalCalculo)
+			escreva(n1," ",operador," ",n2," = ",calcMult(n1,n2))
 			pare
 			caso '/':
-			totalCalculo=calcDiv(n1,n2)
-			escreva(n1,operador,n2," = ",totalCalculo)
+			escreva(n1,operador,n2," = ",calcDiv(n1,n2))
 			pare
 			caso '^':
-			totalCalculo=calcPot(n1,n2)
-			escreva(n1,operador,n2," = ",totalCalculo)
+			escreva(n1,operador,n2," = ",calcPot(n1,n2))
 			pare
 			caso contrario:
 			escreva("Operação inválida. Reveja as instruções e tente novamente.")
@@ -38,29 +33,19 @@ programa
 		}
 	}
 		funcao real calcSoma(real n1, real n2){
-			real totalCalculo
-			totalCalculo=n1+n2
-			retorne totalCalculo
+			retorne n1+n2
 		}
 		funcao real calcSub(real n1, real n2){
-			real totalCalculo
-			totalCalculo=n1-n2
-			retorne totalCalculo
+			retorne n1-n2
 		}
 		funcao real calcMult(real n1, real n2){
-			real totalCalculo
-			totalCalculo=n1*n2
-			retorne totalCalculo
+			retorne n1*n2
 		}
 		funcao real calcDiv(real n1, real n2){
-			real totalCalculo
-			totalCalculo=n1/n2
-			retorne totalCalculo
+			retorne n1/n2
 		}
 		funcao real calcPot(real n1, real n2){
-			real totalCalculo
-			totalCalculo=(n1 * 1) * n2
-			retorne totalCalculo
+			retorne (n1 * 1) * n2
 		}
 		
 }
